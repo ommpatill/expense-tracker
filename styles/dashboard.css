@@ -1,0 +1,125 @@
+/* === Dashboard layout === */
+
+.page-dashboard {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.dashboard-grid {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+/* Summary */
+
+.dashboard-summary {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-4);
+}
+
+.summary-card {
+  border-radius: var(--radius-lg);
+  padding: var(--space-4);
+  background: radial-gradient(circle at top left, #ffffff 0, #f7f4ff 55%);
+  border: 1px solid rgba(218, 214, 247, 0.95);
+  box-shadow: 0 16px 40px rgba(94, 80, 210, 0.1);
+}
+
+.summary-card-label {
+  font-size: var(--text-xs);
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: var(--color-text-muted);
+  margin-bottom: var(--space-2);
+}
+
+.summary-card-value {
+  font-size: 1.7rem;
+  font-weight: 600;
+  color: var(--color-text);
+  letter-spacing: -0.03em;
+}
+
+.summary-card-value--small {
+  font-size: var(--text-lg);
+}
+
+.summary-card-meta {
+  margin-top: 4px;
+  font-size: var(--text-sm);
+  color: var(--color-text-soft);
+}
+
+/* Main columns */
+
+.dashboard-main {
+  display: grid;
+  grid-template-columns: minmax(0, 1.45fr) minmax(0, 1.05fr);
+  gap: var(--space-4);
+}
+
+.dashboard-column {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+/* Chart placeholder */
+
+.card--chart-placeholder {
+  background: radial-gradient(circle at top right, #fefeff 0, #f4f2ff 56%);
+}
+
+.chart-placeholder {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-items: flex-end;
+  gap: var(--space-2);
+  height: 140px;
+  margin-bottom: var(--space-3);
+}
+
+.chart-placeholder-bar {
+  border-radius: 999px;
+  background: linear-gradient(180deg, #7b6cf6, #c6bbff);
+  box-shadow: 0 8px 18px rgba(119, 103, 226, 0.5);
+  opacity: 0.9;
+}
+
+.chart-placeholder-bar--1 {
+  height: 45%;
+}
+
+.chart-placeholder-bar--2 {
+  height: 75%;
+}
+
+.chart-placeholder-bar--3 {
+  height: 55%;
+}
+
+.chart-placeholder-bar--4 {
+  height: 85%;
+}
+
+.chart-placeholder-text {
+  font-size: var(--text-xs);
+  color: var(--color-text-muted);
+}
+
+/* Responsiveness */
+
+@media (max-width: 900px) {
+  .dashboard-main {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .dashboard-summary {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
